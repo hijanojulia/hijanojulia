@@ -1,34 +1,32 @@
-![Júlia Hijano . Estudos de Dados, Dados, Pricing & Sortimento](github-banner.png)
+![Júlia Hijano . Estudos pessoais de dados e tecnologia](github-banner.png)
 
-![Estudos de Dados](https://img.shields.io/badge/Intelig%C3%AAncia_de_Mercado-0B1F3A?style=flat)
 ![SQL](https://img.shields.io/badge/SQL-2F7DE1?style=flat)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat)
-![Pricing](https://img.shields.io/badge/Pricing-F5820B?style=flat)
 
 # Júlia Hijano
 
-**Analista de Estudos de Dados Pleno | Dados, Pricing & Sortimento**
+**Analista de dados | SQL, BigQuery, Databricks, Looker Studio e Power BI**
 
-Transformo dados de mercado em decisão: participação de marcas, competitividade, pricing, comparação de preços e sortimento, com dashboards que a diretoria lê em minutos e insights que viram pauta de reunião. Atualmente no KaBuM!, antes Analista de Dados Jr na Agilbag. CST em Segurança da Informação pela Fatec Americana.
+Trabalho com dados e, fora do expediente, sigo estudando com projetos pessoais. Uso categorias do meu dia a dia, como beleza, moda e casa, porque fica mais fácil aprender quando o assunto interessa de verdade. Sim, o sérum virou pesquisa. CST em Segurança da Informação pela Fatec Americana.
 
 ## O que eu faço
 
-- Leitura de participação de marcas por categoria, marca e concorrente
-- Pricing e comparação de preços: posicionamento, faixas de preço e índice de competitividade
-- Sortimento: portfólio contra demanda, gaps por faixa e persona
+- Participação de marcas em categorias simuladas
+- Comparação de preços de itens que eu mesma compro
+- Organização de fontes públicas e qualidade de dados
 - Modelagem e validação de bases analíticas em SQL (BigQuery e Databricks)
 - Dashboards executivos em Looker Studio e Power BI
 - Agentes conversacionais de mercado em Databricks, com validação de fontes
-- Web scraping e cruzamento de fontes de fontes externas
+- Web scraping e cruzamento de fontes externas
 - Storytelling de dados: uma frase de insight por análise
 
 ## Projetos
 
-- [Beleza em Números](https://github.com/hijanojulia/beleza-em-numeros) . share por categoria/marca com SQL e dashboard
-- [Preço de Vitrine](https://github.com/hijanojulia/preco-de-vitrine) . índice de competitividade e leitura por faixa de preço
+- [Beleza em Números](https://github.com/hijanojulia/beleza-em-numeros) . participação de marcas com dados simulados
+- [Preço de Vitrine](https://github.com/hijanojulia/preco-de-vitrine) . comparação de preços por faixa
 - [Assistente de Estudos](https://github.com/hijanojulia/assistente-de-estudos) . arquitetura de agentes que validam fontes e geram pauta
 - [Garimpando Dados Públicos](https://github.com/hijanojulia/garimpando-dados-publicos) . coleta, qualidade e cruzamento de fontes públicas
 
