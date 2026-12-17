@@ -20,7 +20,7 @@ I turn market data into decisions: participação de marcas, competitiveness, pr
 ## Projects
 
 - [Participação de marcas & Competitiveness](https://github.com/hijanojulia/beleza-em-numeros) . share by category/brand with SQL and dashboards
-- [Preço de Vitrine](https://github.com/hijanojulia/pricing-comparação de preços) . competitiveness index and price-band reading
+- [Preço de Vitrine](https://github.com/hijanojulia/preco-de-vitrine) . competitiveness index and price-band reading
 - [Study Assistant](https://github.com/hijanojulia/assistente-de-estudos) . agent architecture that validates sources and builds agendas
 - [Panning for Public Data](https://github.com/hijanojulia/garimpando-dados-publicos) . collection, data quality and public source crossing
 

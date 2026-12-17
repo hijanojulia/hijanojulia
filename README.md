@@ -28,7 +28,7 @@ Transformo dados de mercado em decisão: participação de marcas, competitivida
 ## Projetos
 
 - [Beleza em Números](https://github.com/hijanojulia/beleza-em-numeros) . share por categoria/marca com SQL e dashboard
-- [Preço de Vitrine](https://github.com/hijanojulia/pricing-comparação de preços) . índice de competitividade e leitura por faixa de preço
+- [Preço de Vitrine](https://github.com/hijanojulia/preco-de-vitrine) . índice de competitividade e leitura por faixa de preço
 - [Assistente de Estudos](https://github.com/hijanojulia/assistente-de-estudos) . arquitetura de agentes que validam fontes e geram pauta
 - [Garimpando Dados Públicos](https://github.com/hijanojulia/garimpando-dados-publicos) . coleta, qualidade e cruzamento de fontes públicas
 
