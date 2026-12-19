@@ -25,6 +25,7 @@ Trabalho com dados e, fora do expediente, sigo estudando com projetos pessoais. 
 
 ## Projetos
 
+- [Beleza Pessoal](https://github.com/hijanojulia/beleza-pessoal) . eu fiz um sistema para escolher produtos de beleza pelo custo-benefício, com perfil, indicações, acompanhamento de preços e a Luma. Faço a coleta automática de 50 produtos 2x/dia no Databricks. [Ver o site](https://hijanojulia.github.io/beleza-pessoal/)
 - [Beleza em Números](https://github.com/hijanojulia/beleza-em-numeros) . participação de marcas com dados simulados
 - [Preço de Vitrine](https://github.com/hijanojulia/preco-de-vitrine) . comparação de preços por faixa
 - [Assistente de Estudos](https://github.com/hijanojulia/assistente-de-estudos) . arquitetura de agentes que validam fontes e geram pauta
